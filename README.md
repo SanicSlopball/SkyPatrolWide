@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36357894/README.md)
 # Tails' Sky Patrol — Widescreen PC Port (Game Gear)
 
 A native Windows/Linux port of **Tails' Sky Patrol** (Sega Game Gear, 1995) that plays in **widescreen** instead of the Game Gear's narrow 160×144 screen. It runs on its own small Game Gear engine (Z80, video chip and sound chip) with an SDL2 frontend, and adds an in-game menu with cheats.
